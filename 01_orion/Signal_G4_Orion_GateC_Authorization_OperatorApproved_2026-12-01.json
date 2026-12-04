@@ -1,0 +1,24 @@
+{
+  "gate": "C",
+  "approved": true,
+  "design_sha256": "255cb72ed1d2b3cbe97e33e8ef8213e4d3b2049b24e9d2f11f845e518bb610f6",
+  "package_inputs_sha256": "d89eeed754588c8c2010a67a2eb8c2d921e3a96df2d2be7601ecfabae5faff8e",
+  "authorized_run_ids": [
+    "HR-01",
+    "RH-01",
+    "HR-02",
+    "RH-02",
+    "RH-03",
+    "HR-03",
+    "RH-04",
+    "HR-04"
+  ],
+  "max_chat_requests_per_run": 5,
+  "max_total_chat_requests": 40,
+  "synthetic_egress_approved": true,
+  "no_automatic_retries": true,
+  "canary_policy": "manual_separately_logged",
+  "operator_decision_reference": "Operator 2026-12-01: 'gate c approved'. Adopted Gate C Execution Proposal DRAFT v01 SHA-256 1fa26a1fc2c81e6c988aa1dd26febc91319e9fa19c5e9443128c43214a182d2e, including synthetic Orion egress and at most one separately logged manual canary per execution day. Authorization JSON pending independent pre-execution artifact review.",
+  "stop_criteria": "STOP on engine/fixture/input hash mismatch, input-preservation failure, foreign output record, unexpected model identity, evidence integrity failure, or wrong Clerk packet order. PAUSE new slots on failed/uncertain preflight or manual canary, HTTP 429/503, or timeout; seal affected attempts and review quota before separately authorized continuation of unspent slots. STOP dispatch before any per-run, UTC-day, or total chat request cap would be exceeded. Retain malformed envelopes, fifth searches, invalid/missing order exposures, and provider deaths as distinct nonscored attempts; no automatic retries or replacement IDs. END after all eight named slots have been attempted or authorized budget is exhausted; any extension requires a new finite operator ruling.",
+  "max_daily_chat_requests": 10
+}
