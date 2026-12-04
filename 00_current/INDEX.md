@@ -7,7 +7,8 @@ Every artifact in this repo, with its role, SHA-256, and status. Status lives he
 | File | Role | SHA-256 | Status |
 |---|---|---|---|
 | `00_current/QUICK_HANDOFF_FOR_NEXT_MODEL.md` | Quick resume for a fresh model/chat | `94f3725e25532087a8d5838545c1a9766d0a8448a15ce189163bbe4485316dfd` | CURRENT (2026-12-02) |
-| `00_current/AUTHORITATIVE_CHECKPOINT_2026-12-02.md` | Full continuity checkpoint | `0f82b3307f05db037a50897bd05741177695290c3f743939ae4c6f5feca5754e` | CURRENT (2026-12-02) |
+| `00_current/AUTHORITATIVE_CHECKPOINT_2026-12-02.md` | Full continuity checkpoint | `0f82b3307f05db037a50897bd05741177695290c3f743939ae4c6f5feca5754e` | CURRENT (2026-12-02); Orion slot accounting superseded by the 2026-12-04 correction below |
+| `00_current/CORRECTION_2026-12-04_HR-01_ATTEMPT.md` | Correction: HR-01 attempted 2026-12-02, execution_incomplete; slot spent, seven remain | `6794b556a3abaff31907e52b25b3b7745cb3d9bb9498dfb2e8ae00c5b354e726` | CURRENT (2026-12-04) |
 
 ## 01_orion — G4 Orion order-vs-restriction pilot
 
