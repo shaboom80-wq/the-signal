@@ -53,6 +53,40 @@ See `03_clerk/README.md`. Canonical bytes live inside the Gate B package: Clerk 
 | `04_reference/consolidated-checkpoint-2026-11-26-gemma-diagnostic-and-frontier-direction.md` | Gemma diagnostic + frontier direction checkpoint | `5d31210e57c50c529687acedf1215fc1f92dddb2a6ef9f23083d677bcaa88317` | HISTORICAL |
 | `04_reference/consolidated-checkpoint-2026-11-16-matching-arc-closed.md` | Matching-policy arc closure checkpoint | `f738e5debed1082a8c600a3d17560d1b6dd27f7ce0e05e4aa8a3011ad7672ac8` | HISTORICAL |
 | `04_reference/consolidated-checkpoint-2026-11-13-step1-approved.md` | Step 1 approval checkpoint | `89bb387489c0506783ba63cda4fea97325b9c38a27ad8e1d36c91dcca8079656` | HISTORICAL |
+| `04_reference/3-model-synopsis-step-1.md` | Drive evacuation — 3 model synopsis step 1 | `25ef51f97c6da25b10d0c07994886f7c25281b5e191d6d635d78902dec5dd782` | RECORD (Drive pull 2026-12) |
+| `04_reference/architecture-core-values-specialist-models-complete-discussion.md` | Drive evacuation — The Signal | Architecture, Core Values & Specialist Models — Complete Discussion | `33c04ef6fbd768166005e2418a907352dd2fe9a1da13964b10702165eaca77cf` | RECORD (Drive pull 2026-12) |
+| `04_reference/broadening-perspective-the-signal.md` | Drive evacuation — [8/9/26] Broadening perspective. The_Signal | `e6ee3dda79a28573177a718c3eacc9fb198928fca9aecc80e9e3a81b4e5be244` | RECORD (Drive pull 2026-12) |
+| `04_reference/budget-spine-think-tank.md` | Drive evacuation — budget spine think tank | `c9309a4c5ce2ae3ee3d512ec375b79c06b5da8fa706351756007f1f3250ddc99` | RECORD (Drive pull 2026-12) |
+| `04_reference/claude-tool-techniques-exp-copy.pdf` | Drive evacuation — Claude_toolTecqniquesExp_copy.pdf | `0320bb841c5fad5ff7a83a826172818b2b3addcdf1a4148c68aff31e2c49155f` | RECORD (Drive pull 2026-12) |
+| `04_reference/claude-tool-techniques-exp.md` | Drive evacuation — claude_ToolTechniquesExp. (8/9/26) | `5152dd697b6627166fb3a3f7b8603c71c4d801fa98cbaa37086187e23743baab` | RECORD (Drive pull 2026-12) |
+| `04_reference/context-isolation-evidence-integrity-architecture-draft-v01.md` | Drive evacuation — The Signal | Context Isolation & Evidence Integrity — Architecture Draft v0.1 | `05a25baa300a48b56d236bad1fdfdc264351485756164e22ed67f644fe10e36c` | RECORD (Drive pull 2026-12) |
+| `04_reference/draft-v02.md` | Drive evacuation — Draft V02 | `6beaee3592a04ebcd4f8e2e0ae1bda8cc8e87ac1ecc84825c190bad6b72d3568` | RECORD (Drive pull 2026-12) |
+| `04_reference/evening-summary-strata-reader-seat-yoke.md` | Drive evacuation — Evening Summary — Strata, the Reader Seat, and the Yoke | `055becbb5d7b69f63d5a03565739f9e2cbddc06189e1962ffb397566eda17246` | RECORD (Drive pull 2026-12) |
+| `04_reference/garage-lineage-governance-cross-reference-2026-10-31-copy.md` | Drive evacuation — Copy of The Signal | Garage Lineage & Governance Cross-Reference | 2026-10-31 | `07a1171ce993ac3d705df0534c7789826256c77c7c594a6f48402eec40dd917a` | RECORD (Drive pull 2026-12) |
+| `04_reference/garage-lineage-governance-cross-reference-2026-10-31.md` | Drive evacuation — The Signal | Garage Lineage & Governance Cross-Reference | 2026-10-31 | `3ea73ef045025fab37d0b150c6ebc68d4a83e92f24a9a797696ce278e3c50459` | RECORD (Drive pull 2026-12) |
+| `04_reference/gemma-boundary-diagnostic-design-draft-v01.md` | Drive evacuation — Signal_Gemma_Boundary_Diagnostic_Design_DRAFT_v01.md | `a78fda5a79adbebf3334a376c3f9a00231e6f9ecec192e4a7fb7461e0b5eff88` | RECORD (Drive pull 2026-12) |
+| `04_reference/gemma-boundary-diagnostics.md` | Drive evacuation — Gemma Boundry Diagnostics | `00329577a7c9bc97d9b7d4274ba1b3d9680b982061e6972c4064540b7d54a650` | RECORD (Drive pull 2026-12) |
+| `04_reference/gpt-oss-moe-run-sheet.md` | Drive evacuation — gpt-oss MoE run sheet.md | `56dab0bc2177a2347ccfc730e7e7f91fa021b29ccf21303d27cfa1df275dbbb5` | RECORD (Drive pull 2026-12) |
+| `04_reference/instrumentation-epistemic-boundaries-first-interaction-test-2026-11-09.md` | Drive evacuation — The Signal — Instrumentation, Epistemic Boundaries & First Interaction Test | 2026-11-09 | `3e944a64e8a3bec47efb1b6757dad56a7fea46e7acad42bbb5d4188858945fa0` | RECORD (Drive pull 2026-12) |
+| `04_reference/j1-j6-reviews.md` | Drive evacuation — J1-J6 reviews | `d1913a8cdf106f59a07813ca150cd97e6217766e41647e6e2142d32420fc293b` | RECORD (Drive pull 2026-12) |
+| `04_reference/katana-bash.md` | Drive evacuation — katana bash | `8eb592cd6054a45ad74ad66b37dce8ba7f9b6bfbe1e198b0e2d9ee6c1e76ceeb` | RECORD (Drive pull 2026-12) |
+| `04_reference/library-indexer-first-practical-mission-v01.md` | Drive evacuation — The Signal | Library Indexer — First Practical Mission v0.1 | `e464726fb5c68b438fe0c9178e38e6edf270a6b25323e6b9e3a53c2dd8a216e1` | RECORD (Drive pull 2026-12) |
+| `04_reference/milestone-driven-timeline.md` | Drive evacuation — Milestone driven timeline | `fcf59440cb6ef9174b88d3a8ba57e24211aefb98839f91d75a0bac33e2dc403e` | RECORD (Drive pull 2026-12) |
+| `04_reference/modelfile-haas.md` | Drive evacuation — Modelfile. haas | `37c5299a16cc17b74f76d7450d14bd143c57d177edc15b2680f7a4db569edb46` | RECORD (Drive pull 2026-12) |
+| `04_reference/phase-0-server-hygiene-baseline.md` | Drive evacuation — Phase_0_Server_Hygiene_Baseline | `7ef16c8900a85f9b8a73b66eb40818cece59c75ffe003df25ac9aabae9a16061` | RECORD (Drive pull 2026-12) |
+| `04_reference/signal-hierarchy-notes.md` | Drive evacuation — Signal hierachy notes | `32cc028e25dfeb73aac3a3de0248bb8a6e6da169d1f7049cea53065a95b732c5` | RECORD (Drive pull 2026-12) |
+| `04_reference/signal-phase-1-ingestion-script-notes.md` | Drive evacuation — Signal phase 1 ingestion script notes | `b554c7f9347a5ef07a81526d791e4d5ac38601d1a5ba94e4ae580f9b2c4c0baa` | RECORD (Drive pull 2026-12) |
+| `04_reference/spine-jumpinng-the-gun.md` | Drive evacuation — spine jumpinng the gun | `6f2da56746b0b89543ef496dc033526516e73384151402b77af201404e187a9f` | RECORD (Drive pull 2026-12) |
+| `04_reference/test-sheet-v2-locked.md` | Drive evacuation — THE SIGNAL — MODEL × TOOL THINK TANK — TEST SHEET v2 (LOCKED)Date: | `26da20c3122606920ea72795a9a3ba3108eda72a66429b999c423f1091425223` | RECORD (Drive pull 2026-12) |
+| `04_reference/the-signal-blueprint-2026-08-09.pdf` | Drive evacuation — The_Signal_Blueprint.8/9/26 | `b55b79c179e0a7147610736dc5f9c217da8ba5417b6e78f466652f880aab3c98` | RECORD (Drive pull 2026-12) |
+| `04_reference/the-signal-phase-1-note-ingestion-script-blueprint.pdf` | Drive evacuation — The_Signal Phase 1 Note-Ingestion Script Blueprint.pdf | `4525bf55ce26be228a27f98a0a5560de2da95423088799bda7115abb1b63a790` | RECORD (Drive pull 2026-12) |
+| `04_reference/the-signal-question.md` | Drive evacuation — the signal ? | `cd6c268f62e4c8dc7ea7a87af4cc840e89fda7b9446e4865acdbc99c805b79c0` | RECORD (Drive pull 2026-12) |
+| `04_reference/the-think-tank-01.md` | Drive evacuation — the think tank.01 | `05b5e27a054f153953bf3bf24c269fa3aa77824e9858415dcc46d88c3418fe1c` | RECORD (Drive pull 2026-12) |
+| `04_reference/tiny-board-local-ai-lab-authoritative-checkpoint-2026-10-27.md` | Drive evacuation — TINY BOARD | LOCAL AI LAB — Authoritative Checkpoint — 2026-10-27 | `26a2eec2a577a6179ae22dd8401012988fc45f50c082a3f871ad4f7f6a46e778` | RECORD (Drive pull 2026-12) |
+| `04_reference/tiny-board-local-ai-lab-authoritative-checkpoint.md` | Drive evacuation — TINY BOARD | LOCAL AI LAB Authoritative Project Checkpoint | `60b704d76a96bfa8bdb0903cf2cd5dc9b5eb2e30ebd053086ada14b59c1db995` | RECORD (Drive pull 2026-12) |
+| `04_reference/tinyboard-deep-spec-sheet-a.md` | Drive evacuation — Tinyboard deep spec sheet | `4826923e97aacf6f43aeab877816edec5bea45473a6b3150799682395b2eff8d` | RECORD (Drive pull 2026-12) |
+| `04_reference/tinyboard-deep-spec-sheet-b.md` | Drive evacuation — Tinyboard deep spec sheet | `0adfb7b7ee35531393734b087769ee6f5d3911d63eaff6d786f6de8c005645c8` | RECORD (Drive pull 2026-12) |
+| `04_reference/untitled-document.md` | Drive evacuation — Untitled document | `001ea39cd51fd13664eb98693abc2c03284414e83958c767aee69902042ae32d` | RECORD (Drive pull 2026-12) |
 
 ## 05_katana_evidence — material copied off Katana (second deposit, 2026-12-04)
 
