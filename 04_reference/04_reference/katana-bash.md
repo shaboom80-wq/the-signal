@@ -1,0 +1,3 @@
+# katana bash
+
+Na -ba ~/signal/siganl-accepted-v04.py    - opens uip v04 code actual -
