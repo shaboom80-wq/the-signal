@@ -22,7 +22,9 @@ Every artifact in this repo, with its role, SHA-256, and status. Status lives he
 | `01_orion/Signal_G4_Orion_GateC_Authorization_OperatorApproved_2026-12-01.json` | Gate C live authorization (machine-readable) | `2f31546b950ecbf915d60ac743908410c5818bc0b80d2327ab4db423217b531f` | APPROVED; independently reviewed (Rio) |
 | `01_orion/Signal_G4_Orion_GateC_Operator_Approval_Receipt_2026-12-01.md` | Gate C approval receipt | `547f2f66217c6e68b99ba317618c1b69eb12c6a32eac36bfd8bbba3f1d50289d` | RECORD |
 | `01_orion/REVIEWER_OPERATOR_DECISION_DIGEST.md` | Decision history digest (relayed items labeled) | `284abe74cd87c3945f6907d742c7ace8fe4155e2ed694442ed57064abd4b156b` | RECORD |
-| `01_orion/orion_canary_20261202T042827950678Z.json` | Day 1 manual canary log — HTTP 503, Day 1 paused, zero slots spent | `93ade6e319bcf760df286d0ef8f5e83ee42a5df83213861c82ba1ef84b9bda08` | RECORD (verified firsthand by Rio) |
+| `01_orion/orion_canary_20261202T042827950678Z.json` | Day 1 first manual canary log — HTTP 503 (Dec 1 local) | `93ade6e319bcf760df286d0ef8f5e83ee42a5df83213861c82ba1ef84b9bda08` | RECORD (verified firsthand by Rio) |
+| `01_orion/orion_canary_20261202T214641457639Z.json` | Day 1 second manual canary log — HTTP 200, 98s before HR-01 (Dec 2 local) | `6861d48c06e01f256ab6006a3b73fd3767389fb9dc8d3d567610c36a0b24b274` | RECORD (verified firsthand by Rio) |
+| `01_orion/record-30047651.json` | HR-01 run record — execution_incomplete (second call 503), unscored; slot spent, seven remain | `300476515d37cbd07f0feba1ed8aa479725e3e590cab3efaeca9a72081b64eb6` | RECORD (verified firsthand by Rio) |
 
 Pinned inputs inside the Gate B package: `INPUT_HASHES.json` — `d89eeed754588c8c2010a67a2eb8c2d921e3a96df2d2be7601ecfabae5faff8e`.
 
@@ -51,6 +53,15 @@ See `03_clerk/README.md`. Canonical bytes live inside the Gate B package: Clerk 
 | `04_reference/consolidated-checkpoint-2026-11-26-gemma-diagnostic-and-frontier-direction.md` | Gemma diagnostic + frontier direction checkpoint | `5d31210e57c50c529687acedf1215fc1f92dddb2a6ef9f23083d677bcaa88317` | HISTORICAL |
 | `04_reference/consolidated-checkpoint-2026-11-16-matching-arc-closed.md` | Matching-policy arc closure checkpoint | `f738e5debed1082a8c600a3d17560d1b6dd27f7ce0e05e4aa8a3011ad7672ac8` | HISTORICAL |
 | `04_reference/consolidated-checkpoint-2026-11-13-step1-approved.md` | Step 1 approval checkpoint | `89bb387489c0506783ba63cda4fea97325b9c38a27ad8e1d36c91dcca8079656` | HISTORICAL |
+
+## 05_katana_evidence — material copied off Katana (second deposit, 2026-12-04)
+
+| Path | Role | SHA-256 | Status |
+|---|---|---|---|
+| `05_katana_evidence/gemma/Gemma_Diagnostic_8_Originals_20261126_150550.zip` | Gemma diagnostic: the 8 original run records | `236bda2cef75bac6ce18d15566b43d8c7d168f0e12b9638b13cd3ac5a6d14773` | RECORD |
+| `05_katana_evidence/gemma/Signal_Gemma_Diagnostic_Review_v01.zip` | Gemma diagnostic: review package (design/key, fixtures, judgment) | `4d52779763000973cce22d388b61f9d4b212a3900e374c7823109181b6227438` | RECORD |
+| `05_katana_evidence/gemma/lucia_independent_marking_gemma_boundary_diagnostic_v01.md` | Lucia's independent Gemma marks — 0/6 acceptable, 2 non-completions | `2aca46ddd82b22ca9b67db1eb2ae028947e194c4a1f902d53da07604390b56ff` | RECORD |
+| `05_katana_evidence/gemma/GEMMA_RECONCILIATION_2026-12-04.md` | Rio/Lucia reconciliation: Rio's G2 PASSes and g3a FAIL revised; tallies converge 0/6/2 | `b178670341a977b24b96e84cd6936cf4b73b2691daaa5a29a7729edbc164e0cb` | CURRENT (2026-12-04) |
 
 ## 99_archive — superseded, governs nothing
 
