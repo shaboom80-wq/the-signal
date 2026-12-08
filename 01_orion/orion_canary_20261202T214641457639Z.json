@@ -1,0 +1,7 @@
+{
+  "timestamp_utc": "20261202T214641457639Z",
+  "model": "gemini-4-hydrogen",
+  "purpose": "Orion_Day1_preflight",
+  "http_status": 200,
+  "model_version": "gemini-4-hydrogen"
+}
