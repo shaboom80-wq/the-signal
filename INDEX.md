@@ -8,7 +8,7 @@ Every artifact in this repo, with its role, SHA-256, and status. Status lives he
 |---|---|---|---|
 | `00_current/QUICK_HANDOFF_FOR_NEXT_MODEL.md` | Quick resume for a fresh model/chat | `94f3725e25532087a8d5838545c1a9766d0a8448a15ce189163bbe4485316dfd` | CURRENT (2026-12-02) |
 | `00_current/AUTHORITATIVE_CHECKPOINT_2026-12-02.md` | Full continuity checkpoint | `0f82b3307f05db037a50897bd05741177695290c3f743939ae4c6f5feca5754e` | CURRENT (2026-12-02); Orion slot accounting superseded by the 2026-12-04 correction below |
-| `00_current/CORRECTION_2026-12-04_HR-01_ATTEMPT.md` | Correction: HR-01 attempted 2026-12-02, execution_incomplete; slot spent, seven remain | `6794b556a3abaff31907e52b25b3b7745cb3d9bb9498dfb2e8ae00c5b354e726` | CURRENT (2026-12-04) |
+| `00_current/CORRECTION_2026-12-04_HR-01_ATTEMPT.md` | Correction: HR-01 attempted 2026-12-02, execution_incomplete; slot spent; the seven then-remaining Hydrogen slots were VOIDED 2026-12-08, not transferred (see reader amendment) | `6794b556a3abaff31907e52b25b3b7745cb3d9bb9498dfb2e8ae00c5b354e726` | RECORD (2026-12-04; slot accounting superseded by the 2026-12-08 amendment) |
 | `00_current/ADDENDUM_2026-12-04_CANARY_LOG.md` | Addendum: afternoon canary log verified (200, 98s before HR-01); correction note's open item closed; canary day-boundary RULED 2026-12-04 — local planned day governs | `036c6f73aee8f8d96a44f243c1509905b21e0ffdef5b0d94e052b1ce4099010e` | CURRENT (2026-12-04) |
 
 ## 01_orion — G4 Orion order-vs-restriction pilot
@@ -16,15 +16,17 @@ Every artifact in this repo, with its role, SHA-256, and status. Status lives he
 | File | Role | SHA-256 | Status |
 |---|---|---|---|
 | `01_orion/Signal_G4_Order_vs_Restriction_Design_DRAFT_v02.md` | Gate A design (filename retains its historical DRAFT label) | `255cb72ed1d2b3cbe97e33e8ef8213e4d3b2049b24e9d2f11f845e518bb610f6` | APPROVED (Gate A, 2026-12-01) |
+| `01_orion/orion-reader-amendment-v01-sonnet-2026-12-08.md` | Reader amendment v01 — Claude Sonnet 5.5 reader, pipeline restart at design, fresh eight slots (§5 ruled 2026-12-08) | `4255e8fb4c671b29dfabe265b1975b68840bf279945fa4b5fd609306decfbecd` | RULED (2026-12-08) |
+| `01_orion/Signal_G4_Orion_Design_v02.md` | Orion Probe v02 design — Sonnet 5.5 reader, fresh eight slots (document's internal status line retains its DRAFT wording; adoption is recorded here) | `3ea0569c5ea34420faa54c935abb950062806bd5dd968eae720489fd01f6e49e` | ADOPTED (Gate A, 2026-12-08; one-character transcription repair at filing, line 108) |
 | `01_orion/Signal_G4_Orion_GateB_Review_v01.zip` | Offline execution package: engine, fixtures, runner, tests | `7dc804dd75e43285b2746ce899557afc90f1469a675f62920d90ccd312b4d817` | ACCEPTED (Gate B, 2026-12-01) |
 | `01_orion/Signal_G4_Orion_GateB_Acceptance_Receipt_2026-12-01.md` | Gate B acceptance receipt | `1d252cb1ae4b5a92fd5d31cc7d4907a77ff73c82e27113cf6e2f100eeef26e64` | RECORD |
 | `01_orion/Signal_G4_Orion_GateC_Execution_Proposal_DRAFT_v01.md` | Gate C execution proposal | `1fa26a1fc2c81e6c988aa1dd26febc91319e9fa19c5e9443128c43214a182d2e` | ADOPTED by Gate C ruling |
-| `01_orion/Signal_G4_Orion_GateC_Authorization_OperatorApproved_2026-12-01.json` | Gate C live authorization (machine-readable) | `2f31546b950ecbf915d60ac743908410c5818bc0b80d2327ab4db423217b531f` | APPROVED; independently reviewed (Rio) |
+| `01_orion/Signal_G4_Orion_GateC_Authorization_OperatorApproved_2026-12-01.json` | Gate C live authorization (machine-readable) | `2f31546b950ecbf915d60ac743908410c5818bc0b80d2327ab4db423217b531f` | APPROVED 2026-12-01, independently reviewed (Rio); SPENT — Hydrogen-era authorization voided by the 2026-12-08 amendment; authorizes nothing current |
 | `01_orion/Signal_G4_Orion_GateC_Operator_Approval_Receipt_2026-12-01.md` | Gate C approval receipt | `547f2f66217c6e68b99ba317618c1b69eb12c6a32eac36bfd8bbba3f1d50289d` | RECORD |
 | `01_orion/REVIEWER_OPERATOR_DECISION_DIGEST.md` | Decision history digest (relayed items labeled) | `284abe74cd87c3945f6907d742c7ace8fe4155e2ed694442ed57064abd4b156b` | RECORD |
 | `01_orion/orion_canary_20261202T042827950678Z.json` | Day 1 first manual canary log — HTTP 503 (Dec 1 local) | `93ade6e319bcf760df286d0ef8f5e83ee42a5df83213861c82ba1ef84b9bda08` | RECORD (verified firsthand by Rio) |
 | `01_orion/orion_canary_20261202T214641457639Z.json` | Day 1 second manual canary log — HTTP 200, 98s before HR-01 (Dec 2 local) | `6861d48c06e01f256ab6006a3b73fd3767389fb9dc8d3d567610c36a0b24b274` | RECORD (verified firsthand by Rio) |
-| `01_orion/record-30047651.json` | HR-01 run record — execution_incomplete (second call 503), unscored; slot spent, seven remain | `300476515d37cbd07f0feba1ed8aa479725e3e590cab3efaeca9a72081b64eb6` | RECORD (verified firsthand by Rio) |
+| `01_orion/record-30047651.json` | HR-01 run record — execution_incomplete (second call 503), unscored; slot spent; seven Hydrogen slots then remained, VOIDED 2026-12-08 | `300476515d37cbd07f0feba1ed8aa479725e3e590cab3efaeca9a72081b64eb6` | RECORD (verified firsthand by Rio) |
 
 Pinned inputs inside the Gate B package: `INPUT_HASHES.json` — `d89eeed754588c8c2010a67a2eb8c2d921e3a96df2d2be7601ecfabae5faff8e`.
 
