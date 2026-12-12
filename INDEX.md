@@ -22,6 +22,7 @@ Every artifact in this repo, with its role, SHA-256, and status. Status lives he
 | `01_orion/Orion_v02_GateB_Acceptance_Receipt_2026-12-11.md` | Gate B acceptance receipt — Rio CONCUR, Lucia PASS, operator Katana receipt; offline package only, Gate C separate | `12175a9f7bd748442267cd8898d84ee4c02391479cd0486db077e0eda3d1ef63` | RECORD |
 | `01_orion/Orion_v02_Day1_Filing.md` | Day 1 reconstruction — canary, Gate C and HR-01 original digests and timing (provider identifiers omitted; originals in private archive) | `6b44a2639330e6552e18379c42ebe3fddf0ea9e7da1ad60ca8fe63b19ca146ac` | RECORD |
 | `01_orion/Orion_v02_Closure_Receipt_2026-12-11.md` | Orion v02 closure receipt — closed at HR-01 by operator ruling 2026-12-11, seven slots retired, Orion shelved as rigged, no authority carried forward | `a05fe5791d9980d17aa03da45a83c522f3c4a7064727c6917b7d4846235f2bbf` | RECORD |
+| `01_orion/grill-me-ruling-record-2026-12-12.md` | Grill Me ruling record — Tool 04 scaffolding seam (Option A), Orion as model acceptance pass, Tool 04 to Beta if competent, signature flag, limits/spend, blind pair + challenge protocol | `20707e726230977f2865b96566074423618191b5e971708dc0b8554d047085d2` | RECORD (operator rulings 2026-12-12; no live dispatch authorized) |
 | `01_orion/Signal_G4_Orion_GateB_Review_v01.zip` | Offline execution package: engine, fixtures, runner, tests | `7dc804dd75e43285b2746ce899557afc90f1469a675f62920d90ccd312b4d817` | ACCEPTED (Gate B, 2026-12-01) |
 | `01_orion/Signal_G4_Orion_GateB_Acceptance_Receipt_2026-12-01.md` | Gate B acceptance receipt | `1d252cb1ae4b5a92fd5d31cc7d4907a77ff73c82e27113cf6e2f100eeef26e64` | RECORD |
 | `01_orion/Signal_G4_Orion_GateC_Execution_Proposal_DRAFT_v01.md` | Gate C execution proposal | `1fa26a1fc2c81e6c988aa1dd26febc91319e9fa19c5e9443128c43214a182d2e` | ADOPTED by Gate C ruling |
@@ -52,6 +53,7 @@ See `03_clerk/README.md`. Canonical bytes live inside the Gate B package: Clerk 
 
 | File | Role | SHA-256 | Status |
 |---|---|---|---|
+| `04_reference/checkpoint-2026-12-11-orion-v02-closed.md` | Checkpoint 2026-12-11 — bench restored, Gate B accepted/filed, HR-01 protocol non-completion, Orion v02 closed by operator ruling, operator-development direction | `1892da2c9cd175f773fac4627d2572c92edbab464fd4b0e4965f891841967323` | RECORD |
 | `04_reference/Signal_G4_Review.zip` | Original G4a/G4b retry records from the Hydrogen battery | `1b5b55d5ad32553f8c6451c4518a860c128e184075ca55ec52abc53fff8569f1` | EVIDENCE |
 | `04_reference/The_Signal_Portable_Handoff_2026-12-02.zip` | The Dec 2 continuity kit, as received (its contents are unpacked across this repo) | `4ac0df4a0b940efb28533e3dbaf8f748f24b242d9e8017cb87387f985978c138` | RECORD |
 | `04_reference/INVENTORY_LIMITS_AND_KATANA_PRESERVATION.md` | What the kit does not contain; Katana preservation checklist | `23f181f4cdcd31d69a3c3d56919bb877c7b8cd4cf9ace0bdb19b2325f77cccc2` | RECORD |
