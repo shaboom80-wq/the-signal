@@ -156,3 +156,44 @@ Per `04_reference/INVENTORY_LIMITS_AND_KATANA_PRESERVATION.md`: the full frontie
 - `99_archive/alpha-lineage/google-keep-document-38aa3e5f.md` — Google Keep Document — sha256 38aa3e5f8a701be4… — alpha (pre-Signal lineage)
 - `99_archive/alpha-lineage/master-log-core-mkii.md` — MASTER_LOG_CORE mkII — sha256 bdabb7ddaf491e90… — alpha (pre-Signal lineage)
 - `99_archive/alpha-lineage/master-log-core-mkii-7d6431ce.md` — MASTER_LOG_CORE mkII — sha256 7d6431cef17d7f70… — alpha (pre-Signal lineage)
+## Hash correction 2026-12-15 — whole-file SHA-256 (supersedes body-hash prefixes above)
+
+Rio's deposit manifest hashed document bodies before prepending provenance headers; Gipitty's audit caught it (37/37 body match, 0/37 whole-file). Hashes below are whole deposited files. Oklahoma excluded (removed 0dba9d2). Path collisions draft-v02/spine-jumpinng-the-gun/untitled-document: entries below are the December 15 deposit versions.
+
+- `04_reference/api-re4think.md` — sha256 cbb34b5b8945f7c5a759545fb1ac8366b61efd19fe23009284438b1ed77fa8cf
+- `04_reference/asus-bazite-actual.md` — sha256 d85e5eed92f51c31fefed0934de80eaea540a3d8e3010c5ff4de6de06549f9d0
+- `04_reference/bazzite-kde-plasma-keyboard-shortcuts-v2.md` — sha256 cc416304f79b597a84beb86bbdd333e2cb8c41a260881b1d7334f8024e63fa35
+- `04_reference/bazzite-kde-plasma-keyboard-shortcuts.md` — sha256 d0deabe58e4f2c7c931b1605208a0cea11ccbc1075c4e6c491a516ee64aec6ce
+- `04_reference/draft-v02.md` — sha256 f7f8788d36db3bd1c68f2a0a135c03c8fa7169a43514c045be87b41acae81079
+- `04_reference/dual-boot-clean-up-and-bazzite-migration-log.md` — sha256 a9f5b710caa3e837cc48abf28b6c8ac82783e94cbc52bb450e35498320587404
+- `04_reference/evening-summary-strata-the-reader-seat-and-the-yoke.md` — sha256 242a2b248aaca4eceb5468b32e3c6e4d0bcd57c148241ade8953d3fbc82efa53
+- `04_reference/excalibur-bazzite-prep-crib-notes-v2.md` — sha256 23f64c1599aa76a5aae4c2ed8bbdf56fe2a125999dbdf926c3266163ef466896
+- `04_reference/excalibur-bazzite-prep-crib-notes.md` — sha256 f89fc30e62c88a09b4909bcdcee6667c535ba2e9a7bf5911fcca74871da90888
+- `04_reference/glyn-s-hot-fix.md` — sha256 5682152205b7e53bdfd5985e18982e855477e97dd6db310388ff6f21a4693cec
+- `04_reference/msi-katana-dual-boot-manifest-pop-os-windows-v2.md` — sha256 81b0011e352f5b6adc7176eb4c60bb8868bb19465b64031efb7a4eb6bacd0372
+- `04_reference/msi-katana-dual-boot-manifest-pop-os-windows.md` — sha256 e6e8b252ee243459fb4bf0d88cbdb5f96458c80adabc3767bbe4d868d90e0fcf
+- `04_reference/project-rock-nvidia-shield-2015-ssd-swap-manifest.md` — sha256 2d62e22a033009361959ef302c7236d31a075a7c6c7afc18ca3bc4635bcb500e
+- `04_reference/reveng-boom.md` — sha256 094d53660a49039958d06a6170173e32cfe61c9c095705739ce9c190791ab7c3
+- `04_reference/rog-ally-x-bazzite-deployment-protocol.md` — sha256 ac388b13bb3a69a50387d4dd6c7487e7f9c469ec73c64f34c038b43caf43610c
+- `04_reference/spine-jumpinng-the-gun.md` — sha256 ef4e8f4900c71dfd71865d8c4c5a66c634c6441155f4cec19360a1a05c8ea94d
+- `04_reference/tiny-board-local-ai-lab-authoritative-project-checkpoint.md` — sha256 5b3db0ab26a90652afe997be98606994366e8526c57ead29f5787262b91181c7
+- `04_reference/tinyboard-deep-spec-sheet-54ed6656.md` — sha256 95463bbed0cff58a54b73f4e536a00ad3a493f253bf979be2c55edd7cb9e9e23
+- `04_reference/tinyboard-deep-spec-sheet.md` — sha256 0282185c9885b16069380c46cf67a8a56da6bfda754033e571c337cf5142ee7d
+- `04_reference/untitled-document.md` — sha256 b9415c609fcde3fa45f220462dd4df5056f997e3ce32d54b3af6e484014dffe5
+- `04_reference/upate-hangs-bazzite.md` — sha256 9e09eab250c4befdc6af9dbfbf6a98d9dad5392bcdcfe29890b7ebe511784478
+- `99_archive/early-think-tank/budget-spine-think-tank.md` — sha256 f72da1e15b8e3e1f732e6bfb61d2552ff378e96a4051cb8029d21eefe9775931
+- `99_archive/early-think-tank/from-gemma2.md` — sha256 4f4f7ba2868a4e8f6c2ec80cbf59656d3f51f77d6fc4748739cc6d4bb110b491
+- `99_archive/early-think-tank/g4-think-tank.md` — sha256 8f68f2f4e31f36658a0933b17dcad69ef7e2e60562d7c5504895ea84e930dc65
+- `99_archive/early-think-tank/gemma-boundry-diagnostics.md` — sha256 f4e6bb6ee0f453f44eeb50cf072bb1b91f3556155c4615e35bbeb39d0560c9d2
+- `99_archive/early-think-tank/j1-j6-reviews.md` — sha256 389fa9158c4c0a582d53ed5dee271b40ec179778f43dc7e2e2200383cecb6da4
+- `99_archive/early-think-tank/signal-gemma-boundary-diagnostic-design-draft-v01-md.md` — sha256 3b331197c0bb5a66a82e4294550f4b7cce66a6fb15d7e9f723857724476f7eb6
+- `99_archive/early-think-tank/the-signal-model-tool-think-tank-test-sheet-v2-locked-date.md` — sha256 baa29334f8dc6b348dbb61d7c26d4a7e3c6a4fe2f981b34fccce883865025045
+- `99_archive/early-think-tank/the-think-tank-01.md` — sha256 45798e3e55c766dbfc23afb0953916590db5d52e336a5291768f3c1352b8c44d
+- `99_archive/alpha-lineage/google-keep-document-38aa3e5f.md` — sha256 96bf7eff7f94fea4daa6d46f1fe56a3df312f8d165f41a38091485c5b9fd4077
+- `99_archive/alpha-lineage/google-keep-document.md` — sha256 32a532e63d6ceb5b8e8729398c09952a652c97e9ad99c221fe4c078183c276c1
+- `99_archive/alpha-lineage/master-core-log-mkii-rolling-window-interaction-log.md` — sha256 d2b2a31db57232db0ee06491eae4b0552b74bdf7a6a9dfc4d63042dac6bc2fb1
+- `99_archive/alpha-lineage/master-garage-schematic-baseline-final.md` — sha256 ef27e8df976ed65de12cafed542232c5da017a231d55e21494e7da2b7fc2a189
+- `99_archive/alpha-lineage/master-log-core-mkii-7d6431ce.md` — sha256 20168326982f4c9270b4c436c119e4cbc1572b0d1a33b787dfe63c44a92af320
+- `99_archive/alpha-lineage/master-log-core-mkii.md` — sha256 c237a62b95012eeebc5a9977842d2db2fd77b59d1ccfe1bf07ab76e623fc4265
+- `99_archive/alpha-lineage/sesami-al-langaugealive-a4cb2700.md` — sha256 338a75f90c5f9f591740985e33d97e3fca89e341d9aed5725e2b3dba7117fe40
+- `99_archive/alpha-lineage/sesami-al-langaugealive.md` — sha256 4c72e1e919f781822652b6e2854319a818f44bfa8ee5c0d04eabf951770faf10
