@@ -1,0 +1,39 @@
+# Deposit manifest 2026-12-15 — root Drive docs by stratum (Shane ruled boundaries; Annex reclassified out as band material)
+- `04_reference/api-re4think.md` — API re4think — sha256 0e3a0d696bc9ab56… — current Signal
+- `04_reference/draft-v02.md` — Draft V02 — sha256 b6b4e112c1a9856b… — current Signal
+- `04_reference/spine-jumpinng-the-gun.md` — spine jumpinng the gun — sha256 018431498a58b529… — current Signal
+- `04_reference/evening-summary-strata-the-reader-seat-and-the-yoke.md` — Evening Summary — Strata, the Reader Seat, and the Yoke — sha256 66150a6c05bf84b7… — current Signal
+- `04_reference/tiny-board-local-ai-lab-authoritative-project-checkpoint.md` — TINY BOARD | LOCAL AI LAB Authoritative Project Checkpoint — sha256 983fadd0281daf7a… — current Signal
+- `04_reference/tinyboard-deep-spec-sheet.md` — Tinyboard deep spec sheet — sha256 9436bb72e73ea414… — current Signal
+- `04_reference/tinyboard-deep-spec-sheet-54ed6656.md` — Tinyboard deep spec sheet — sha256 54ed6656f14970a5… — current Signal
+- `04_reference/untitled-document.md` — Untitled document — sha256 9fee252eea5274e3… — current Signal
+- `04_reference/reveng-boom.md` — ReVEnG_BOOM — sha256 42a1ec565c73026c… — current Signal
+- `04_reference/upate-hangs-bazzite.md` — Upate hangs bazzite — sha256 1b9f53e671bf7e26… — current Signal
+- `04_reference/oklahoma.md` — Oklahoma — sha256 cc1f61df6cfb27b4… — current Signal
+- `04_reference/glyn-s-hot-fix.md` — Glyn's Hot Fix — sha256 f183b1899e24232f… — current Signal
+- `04_reference/asus-bazite-actual.md` — Asus bazite actual — sha256 152ffb1ae6f2af15… — current Signal
+- `04_reference/excalibur-bazzite-prep-crib-notes-v2.md` — EXCALIBUR_BAZZITE_PREP_CRIB_NOTES_V2 — sha256 db612b3805b483ee… — current Signal
+- `04_reference/excalibur-bazzite-prep-crib-notes.md` — EXCALIBUR_BAZZITE_PREP_CRIB_NOTES — sha256 5b878974751fc9d4… — current Signal
+- `04_reference/dual-boot-clean-up-and-bazzite-migration-log.md` — Dual Boot Clean Up and Bazzite Migration Log — sha256 000691daf058cf6b… — current Signal
+- `04_reference/project-rock-nvidia-shield-2015-ssd-swap-manifest.md` — Project Rock: Nvidia Shield 2015 SSD Swap Manifest — sha256 47731dd9e75a01f7… — current Signal
+- `04_reference/msi-katana-dual-boot-manifest-pop-os-windows-v2.md` — MSI Katana Dual-Boot Manifest: Pop!_OS & Windows V2 — sha256 9cca698a58812c2b… — current Signal
+- `04_reference/msi-katana-dual-boot-manifest-pop-os-windows.md` — MSI Katana Dual-Boot Manifest: Pop!_OS & Windows — sha256 8f1d2558f4ba9e4f… — current Signal
+- `04_reference/bazzite-kde-plasma-keyboard-shortcuts-v2.md` — Bazzite KDE Plasma Keyboard Shortcuts V2 — sha256 edbbfd469c661d3c… — current Signal
+- `04_reference/bazzite-kde-plasma-keyboard-shortcuts.md` — Bazzite KDE Plasma Keyboard Shortcuts — sha256 7f0c8ad1c89de496… — current Signal
+- `04_reference/rog-ally-x-bazzite-deployment-protocol.md` — ROG Ally X: Bazzite Deployment Protocol — sha256 629ce1e749f34d5f… — current Signal
+- `99_archive/early-think-tank/g4-think-tank.md` — G4 think tank — sha256 98abba02efb18b67… — early think tank
+- `99_archive/early-think-tank/gemma-boundry-diagnostics.md` — Gemma Boundry Diagnostics — sha256 d3a8e950554a6e70… — early think tank
+- `99_archive/early-think-tank/signal-gemma-boundary-diagnostic-design-draft-v01-md.md` — Signal_Gemma_Boundary_Diagnostic_Design_DRAFT_v01.md — sha256 a1ea230f7022f8a5… — early think tank
+- `99_archive/early-think-tank/j1-j6-reviews.md` — J1-J6 reviews — sha256 e3863e74e40951ba… — early think tank
+- `99_archive/early-think-tank/budget-spine-think-tank.md` — budget spine think tank — sha256 b9b3333502bd7d51… — early think tank
+- `99_archive/early-think-tank/the-signal-model-tool-think-tank-test-sheet-v2-locked-date.md` — THE SIGNAL — MODEL × TOOL THINK TANK — TEST SHEET v2 (LOCKED)Date:  — sha256 06274b2c82eecbed… — early think tank
+- `99_archive/early-think-tank/the-think-tank-01.md` — the think tank.01 — sha256 5d831b76b6017240… — early think tank
+- `99_archive/early-think-tank/from-gemma2.md` — FROM gemma2 — sha256 dba88b5fa04c826c… — early think tank
+- `99_archive/alpha-lineage/sesami-al-langaugealive.md` — Sesami.al_LangaugeAlive — sha256 52218323ddbb3901… — alpha (pre-Signal lineage)
+- `99_archive/alpha-lineage/sesami-al-langaugealive-a4cb2700.md` — Sesami.al_LangaugeAlive — sha256 a4cb2700ec38a0ed… — alpha (pre-Signal lineage)
+- `99_archive/alpha-lineage/master-core-log-mkii-rolling-window-interaction-log.md` — MASTER_CORE_LOG mkII - Rolling Window Interaction Log — sha256 219ceefcd41f664a… — alpha (pre-Signal lineage)
+- `99_archive/alpha-lineage/google-keep-document.md` — Google Keep Document — sha256 fbdb99bbe875a4c6… — alpha (pre-Signal lineage)
+- `99_archive/alpha-lineage/master-garage-schematic-baseline-final.md` — Master Garage Schematic Baseline Final — sha256 2b3416f882835731… — alpha (pre-Signal lineage)
+- `99_archive/alpha-lineage/google-keep-document-38aa3e5f.md` — Google Keep Document — sha256 38aa3e5f8a701be4… — alpha (pre-Signal lineage)
+- `99_archive/alpha-lineage/master-log-core-mkii.md` — MASTER_LOG_CORE mkII — sha256 bdabb7ddaf491e90… — alpha (pre-Signal lineage)
+- `99_archive/alpha-lineage/master-log-core-mkii-7d6431ce.md` — MASTER_LOG_CORE mkII — sha256 7d6431cef17d7f70… — alpha (pre-Signal lineage)
